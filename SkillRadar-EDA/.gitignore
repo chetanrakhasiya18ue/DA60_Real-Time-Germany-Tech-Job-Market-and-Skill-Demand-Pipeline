@@ -1,0 +1,9 @@
+# Raw job ads are kept out of the public repository (see data/raw/README.md)
+data/raw/*
+!data/raw/README.md
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+~$*
